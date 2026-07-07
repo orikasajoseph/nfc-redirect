@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>打开坐姿监测</title>
+  <script>
+    const url = 'weixin://dl/business/?appid=wx82e7069d1f42f652&path=pages%2Findex%2Findex&env_version=trial';
+    window.location.href = url;
+    setTimeout(function() {
+      if (!document.hidden) {
+        document.body.innerHTML = '<div style="text-align:center;padding-top:40px;font-size:16px;"><p>正在跳转微信...</p><p>如果没有自动打开，请<a href="' + url + '">点击这里</a></p></div>';
+      }
+    }, 2000);
+  </script>
+</head>
+<body style="background:#f5f6fa;font-family:sans-serif;margin:0;padding:20px;">
+  <p style="text-align:center;margin-top:60px;">正在打开坐姿监测小程序...</p>
+</body>
+</html>
